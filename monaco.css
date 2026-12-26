@@ -1,0 +1,14 @@
+@font-face {
+  font-family: OJMono;
+  src: local("Monaco"), url("chrome-extension://__MSG_@@extension_id__/Monaco.ttf") format("truetype");
+  font-display: swap;
+}
+
+/* Outrank the site's important rule even when the extension loads first. */
+:root .code-font .CodeMirror,
+:root .code-font .CodeMirror textarea,
+.monaco-editor .view-lines,
+.monaco-editor .line-numbers,
+.monaco-editor textarea.inputarea {
+  font-family: OJMono, Monaco, Consolas, monospace !important;
+}

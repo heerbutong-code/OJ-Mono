@@ -1,0 +1,59 @@
+{
+  "manifest_version": 3,
+  "name": "OJ Mono",
+  "version": "1.3.1",
+  "description": "在牛客题霸、牛客竞赛、洛谷提交代码框和码蹄集刷题编辑器中使用 Monaco 字体。",
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "Monaco.ttf"
+      ],
+      "matches": [
+        "https://ac.nowcoder.com/*",
+        "https://www.nowcoder.com/*",
+        "https://nowcoder.com/*",
+        "https://www.luogu.com.cn/*",
+        "https://luogu.com.cn/*",
+        "https://www.matiji.net/*",
+        "https://matiji.net/*"
+      ]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://ac.nowcoder.com/acm/*"
+      ],
+      "css": [
+        "monaco.css"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.nowcoder.com/practice/*",
+        "https://nowcoder.com/practice/*",
+        "https://www.matiji.net/exam/brushquestion/*",
+        "https://matiji.net/exam/brushquestion/*"
+      ],
+      "css": [
+        "monaco.css"
+      ],
+      "js": [
+        "practice.js"
+      ],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.luogu.com.cn/problem/*",
+        "https://luogu.com.cn/problem/*"
+      ],
+      "css": [
+        "luogu.css"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}

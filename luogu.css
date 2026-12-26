@@ -1,0 +1,17 @@
+@font-face {
+  font-family: OJMono;
+  src: local("Monaco"), url("chrome-extension://__MSG_@@extension_id__/Monaco.ttf") format("truetype");
+  font-display: swap;
+}
+
+/* Only the editable code pane inside the problem submission card. */
+.main .l-card.burger .v-codemirror .cm-scroller:has(> .cm-content[contenteditable="true"][data-language]) {
+  &,
+  & .cm-content,
+  & .cm-line,
+  & .cm-line span,
+  & .cm-lineNumbers,
+  & .cm-lineNumbers .cm-gutterElement {
+    font-family: OJMono, Monaco, Consolas, monospace !important;
+  }
+}
